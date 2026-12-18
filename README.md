@@ -6,7 +6,7 @@
 
 <p align="center"><img width="100%" src="info.svg"/></p>
 
-_Must current work is being done on the `devices_revamp` branch. The master branch is being left as-is for now to maintain stability for older projects. If starting a new project, please use the `devices_revamp` branch. This will be merged at some point in the future._
+_Most current work is being done on the `devices_revamp` branch. The master branch is being left as-is for now to maintain stability for older projects. If starting a new project, please use the `devices_revamp` branch. This will be merged at some point in the future._
 
 `JISA` is a library that I created, here in the Cavendish Laboratory, because I really (really really really) do not like LabVIEW. If you're ever in the mood to be forcibly bored into an early grave, ask me why. You can read all about it, as well as how to use it, on the [JISA Wiki](https://github.com/OE-FET/JISA/wiki).
 
